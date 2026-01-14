@@ -1,0 +1,23 @@
+## Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+
+## IDEs
+.idea/
+.vscode/
+*.iml
+
+## Platform build outputs (when generated)
+android/.gradle/
+android/local.properties
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+ios/.symlinks/
+
+## Misc
+*.log
+*.lock
+.DS_Store
