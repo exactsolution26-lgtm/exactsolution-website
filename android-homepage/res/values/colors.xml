@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_bg">#0E1116</color>
+    <color name="brand_surface">#151A21</color>
+    <color name="brand_card">#1C232D</color>
+    <color name="brand_primary">#4DA3FF</color>
+    <color name="brand_success">#36D399</color>
+    <color name="brand_warning">#F6C453</color>
+    <color name="brand_text">#E6EDF3</color>
+    <color name="brand_muted">#9AA4B2</color>
+    <color name="brand_border">#2A3441</color>
+</resources>
